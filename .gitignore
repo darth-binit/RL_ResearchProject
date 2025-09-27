@@ -1,0 +1,33 @@
+# Python / build
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+
+# Virtual env & IDE
+.venv/
+.idea/
+.vscode/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS junk
+.DS_Store
+
+# Data & heavy artifacts (keep tiny readme so dirs exist)
+data/
+!data/README.md
+
+cache/
+!cache/README.md
+!cache/precompute.pkl    # keep the precompute blob if you want it in git
+
+runs/
+logs/
+
+# Figures / outputs (optional)
+figures/
+outputs/

@@ -1,0 +1,22 @@
+# core
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+tqdm==4.66.4
+matplotlib==3.8.4
+PyYAML==6.0.1
+torch
+
+# geo
+geopandas==0.14.4
+shapely==2.0.4
+pyproj==3.6.1
+fiona==1.9.6
+rtree==1.3.0
+osmnx==1.9.3
+geopy==2.4.1
+networkx==3.2.1
+
+# gym / rl
+gym==0.26.2
+gym-notices==0.0.8
